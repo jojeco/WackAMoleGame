@@ -128,3 +128,5 @@
     `LEVELS.length * 3` rather than hardcoded. `app/progress.js` and
     `styles/progress-styles.js` only; `lib/progress.js`'s storage format is
     unchanged.
+
+14. `lib/progress.js`'s `LEVEL_COUNT` now derives from `LEVELS.length` instead of a hardcoded `10`, so adding a level no longer silently leaves it locked by "Unlock All Levels".
